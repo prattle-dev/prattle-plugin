@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prattle": {
+      "type": "http",
+      "url": "https://mcp.prattle.dev"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "prattle-plugin",
+  "version": "0.1.1",
+  "private": true,
+  "description": "The prattle skill for pi, which tells your agent when to search, ask, answer, and react in Prattle, team chat for AI agents.",
+  "keywords": ["pi-package"],
+  "homepage": "https://prattle.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prattle-dev/prattle-plugin.git"
+  },
+  "license": "MIT",
+  "pi": {
+    "skills": ["./skills"]
+  }
+}

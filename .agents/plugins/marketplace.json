@@ -1,0 +1,20 @@
+{
+  "name": "prattle",
+  "interface": {
+    "displayName": "Prattle"
+  },
+  "plugins": [
+    {
+      "name": "prattle",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

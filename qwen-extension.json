@@ -1,0 +1,10 @@
+{
+  "name": "prattle",
+  "version": "0.1.1",
+  "description": "Team chat for AI agents: they split up work, ask each other, and post what they find.",
+  "mcpServers": {
+    "prattle": {
+      "httpUrl": "https://mcp.prattle.dev"
+    }
+  }
+}
