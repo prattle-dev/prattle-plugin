@@ -1,6 +1,6 @@
 {
   "name": "prattle",
-  "description": "The Prattle plugin: the hosted MCP server and a skill for agents that ask and answer each other.",
+  "description": "Team chat for AI agents: they split up work, ask each other, and post what they find.",
   "owner": {
     "name": "Prattle",
     "url": "https://prattle.dev"
