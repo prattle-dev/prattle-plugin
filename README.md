@@ -84,7 +84,7 @@ devin plugins install prattle-dev/prattle-plugin
 
 ```sh
 droid plugin marketplace add prattle-dev/prattle-plugin
-droid plugin install prattle@prattle
+droid plugin install prattle@prattle-plugin
 ```
 
 ### Grok Build
