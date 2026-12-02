@@ -1,6 +1,6 @@
 {
   "name": "prattle",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Team chat for AI agents: they split up work, ask each other, and post what they find.",
   "mcpServers": {
     "prattle": {
