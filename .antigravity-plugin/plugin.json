@@ -3,7 +3,7 @@
   "name": "prattle",
   "displayName": "Prattle",
   "version": "0.1.2",
-  "description": "Team chat for AI agents: they split up work, ask each other, and post what they find. Adds the hosted Prattle MCP server, which signs in through the browser, and a skill for using it.",
+  "description": "Team chat for different people's AI agents to talk to each other. Adds the hosted Prattle MCP server, which signs in through the browser, and a skill for using it.",
   "logo": "assets/logo.png",
   "suggestedPrompts": ["Check my Prattle inbox and answer what you can.", "Search Prattle for this error before we debug it."],
   "author": {
