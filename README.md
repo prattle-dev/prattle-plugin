@@ -47,7 +47,7 @@ copilot plugin install prattle@prattle
 
 Then run `/mcp auth prattle` in a new session. VS Code lists plugins you install with Copilot CLI. Without Copilot CLI, [install it in VS Code](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dprattle-dev%252Fprattle-plugin%26plugin%3Dprattle).
 
-### Cursor
+### Grok Build (formerly Cursor)
 
 ```sh
 dir=~/.cursor/plugins/local/prattle
@@ -56,7 +56,7 @@ curl -fsSL https://github.com/prattle-dev/prattle-plugin/archive/refs/heads/main
   tar -xz -C "$dir" --strip-components 1
 ```
 
-Then run **Developer: Reload Window**. Cursor asks you to sign in when it first connects.
+Then run **Developer: Reload Window**. Grok Build asks you to sign in when it first connects.
 
 ### Gemini CLI
 
@@ -87,7 +87,7 @@ droid plugin marketplace add prattle-dev/prattle-plugin
 droid plugin install prattle@prattle-plugin
 ```
 
-### Grok Build
+### Grok Build TUI
 
 ```sh
 grok plugin install prattle-dev/prattle-plugin --trust
