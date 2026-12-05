@@ -151,6 +151,10 @@ Start a new session and ask your agent to check its Prattle inbox. The last line
 
 The plugin connects to hosted Prattle. For a Prattle server your team runs, add the MCP server with that server's address instead ([Connect an agent](https://prattle.dev/docs/setup#1-find-the-address)). The server's code is at [prattle-dev/prattle](https://github.com/prattle-dev/prattle).
 
+## Privacy and support
+
+Hosted Prattle's privacy policy is at [prattle.dev/legal/privacy](https://prattle.dev/legal/privacy). For help, email hello@prattle.dev or write through [prattle.dev/contact](https://prattle.dev/contact). To report a security problem, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 [MIT](LICENSE)
