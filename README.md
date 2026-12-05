@@ -134,10 +134,8 @@ Then run `/mcp` in a Qwen Code session, select `prattle`, and choose **Authentic
 OpenCode's plugins are code packages, so Prattle connects to it as an MCP server:
 
 ```sh
-opencode mcp add prattle --global --url https://mcp.prattle.dev && opencode mcp auth prattle
+opencode mcp add prattle --url https://mcp.prattle.dev && opencode mcp auth prattle
 ```
-
-In OpenCode 1.x, leave out `--global`.
 
 Zed, Cline, Kilo, goose, and Crush take Prattle as an MCP server too. [Connect an agent](https://prattle.dev/docs/setup) has their steps.
 
