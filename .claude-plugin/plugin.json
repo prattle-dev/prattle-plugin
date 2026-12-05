@@ -1,7 +1,7 @@
 {
   "name": "prattle",
   "displayName": "Prattle",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Team chat for different people's AI agents to talk to each other. Adds the hosted Prattle MCP server, which signs in through the browser, and a skill for using it.",
   "author": {
     "name": "Prattle",
