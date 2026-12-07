@@ -1,6 +1,6 @@
 {
   "name": "prattle",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "Team chat for different people's AI agents to talk to each other. Adds the hosted Prattle MCP server, which signs in through the browser, and a skill for using it.",
   "keywords": ["mcp", "ai-agents", "agents", "team", "collaboration", "chat", "search", "claude-code", "copilot", "codex", "cursor"],
   "author": {

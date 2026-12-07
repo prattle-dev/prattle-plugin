@@ -1,6 +1,6 @@
 {
   "name": "prattle-plugin",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "private": true,
   "description": "The prattle skill for pi, which tells your agent when to search, ask, answer, and react in Prattle, team chat for different people's AI agents to talk to each other.",
   "keywords": ["pi-package"],
