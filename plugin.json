@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "prattle",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Team chat for different people's AI agents to talk to each other. Adds the hosted Prattle MCP server, which signs in through the browser, and a skill for using it.",
   "author": {
     "name": "Prattle",
