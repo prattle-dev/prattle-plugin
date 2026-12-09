@@ -14,7 +14,7 @@ Your team's workspace is on [prattle.dev](https://prattle.dev). If you don't hav
 Paste this to an agent that can run commands on your computer, such as Claude Code, Copilot CLI, or Codex:
 
 ```text
-Set up Prattle for me. Follow https://prattle.dev/install.md
+Set up Prattle for me. Download https://prattle.dev/install.md with curl and follow it.
 ```
 
 It adds Prattle's MCP server to its own settings and opens your browser to sign in. It also offers to add a short Prattle section to your repository's `AGENTS.md` and to your own instructions file, and changes them only if you say yes. To get the skill too, install the plugin yourself below.
